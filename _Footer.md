@@ -1,6 +1,5 @@
-# <html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+# QUESTION AND ANSWERS
+
 
 1 | What is the primary function of the machine? | To Store and Dispense drill bits |   | YES |  
 -- | -- | -- | -- | -- | --
