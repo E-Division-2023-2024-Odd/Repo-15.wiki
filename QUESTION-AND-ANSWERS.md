@@ -1,4 +1,4 @@
-#1. QUESTION AND ANSWERS
+# 1. QUESTION AND ANSWERS
 
 
 1 | What is the primary function of the machine? | To Store and Dispense drill bits |   | YES |  
